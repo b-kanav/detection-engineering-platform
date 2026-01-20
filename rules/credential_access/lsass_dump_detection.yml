@@ -2,7 +2,7 @@ title: LSASS Memory Dump Attempt
 id: a1b2c3d4-5678-90ab-cdef-1234567890ab
 status: stable
 description: Detects attempts to dump LSASS process memory for credential theft
-author: Kanav (Eli Lilly Detection Engineering)
+author: K
 date: 2025-01-05
 modified: 2025-01-05
 tags:
