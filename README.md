@@ -7,7 +7,7 @@ A modern detection engineering pipeline for creating, testing, and deploying sec
 
 This platform provides a complete workflow for managing security detections from development to deployment:
 
-- **Rule Development**: Structured YAML-based detection rules organized by MITRE ATT&CK tactics
+- **Rule Development**: Structured Sigma rules/YAML-based detection rules organized by MITRE ATT&CK tactics
 - **Automated Testing**: Comprehensive test suite to validate detection logic
 - **CI/CD Integration**: GitHub Actions workflows for continuous validation
 - **Metrics & Monitoring**: Track detection performance and coverage
