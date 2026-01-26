@@ -1,6 +1,4 @@
-I'll help you create a comprehensive README for your detection engineering platform. Based on your repository structure, here's a professional README:
 
-```markdown
 # Detection Engineering Platform
 
 A modern detection engineering pipeline for creating, testing, and deploying security detection rules with continuous integration and automated validation.
